@@ -12,7 +12,7 @@ To model the spread of an infectious disease using the **SEIR (Susceptible-Expos
 ## 📈 Key Result
 The calibrated SEIR model successfully captures the epidemic wave dynamics, including the peak timing and decay phase, showing strong agreement with empirical data.
 
-![SEIR Model Fitted to Real Data](seir_fit_preview.png)
+![SEIR Model Fitted to Real Data](seir_fit_preview.png.png)
 
 ## 📁 Repository Structure
 - `basic_seir_simulation.py`: Baseline SEIR simulation without real data.
